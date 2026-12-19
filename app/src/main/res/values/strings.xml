@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">পড়ুয়া সাথী</string>
+    <string name="app_tagline">নবম শ্রেণির স্মার্ট পড়াশোনার সাথী</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_library">বই</string>
+    <string name="nav_doubt">প্রশ্ন</string>
+    <string name="nav_flashcards">কার্ড</string>
+    <string name="nav_planner">রুটিন</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Onboarding / API Key -->
+    <string name="onboarding_title">পড়ুয়া সাথী-তে স্বাগতম!</string>
+    <string name="onboarding_subtitle">তোমার নিজের Gemini API key বসাও। এটি শুধু তোমার ফোনেই সুরক্ষিতভাবে সংরক্ষিত থাকবে।</string>
+    <string name="onboarding_guide_title">কীভাবে বিনামূল্যে API key পাবে?</string>
+    <string name="onboarding_guide_steps">১. aistudio.google.com/apikey ওপেন করো\n২. Google অ্যাকাউন্ট দিয়ে সাইন-ইন করো\n৩. "Create API key" বাটনে ট্যাপ করো\n৪. Key-টি কপি করে নিচের ঘরে পেস্ট করো</string>
+    <string name="api_key_label">Gemini API Key</string>
+    <string name="api_key_placeholder">এখানে API key পেস্ট করো...</string>
+    <string name="api_key_save_continue">সংরক্ষণ করে শুরু করো</string>
+    <string name="api_key_test">Key পরীক্ষা করো</string>
+    <string name="api_key_testing">পরীক্ষা করা হচ্ছে...</string>
+    <string name="api_key_valid">API key ঠিক আছে!</string>
+    <string name="api_key_invalid">API key কাজ করছে না। আবার চেক করো।</string>
+    <string name="api_key_empty_error">দয়া করে একটি বৈধ API key বসাও।</string>
+    <string name="api_key_security_note">তোমার key কখনোই কোনো সার্ভারে পাঠানো হয় না বা লগ করা হয় না। এটি Android Keystore দিয়ে এনক্রিপ্ট করে রাখা হয়।</string>
+
+    <!-- Subjects -->
+    <string name="subject_bengali">বাংলা</string>
+    <string name="subject_english">ইংরেজি</string>
+    <string name="subject_math">গণিত</string>
+    <string name="subject_physical_science">ভৌত বিজ্ঞান</string>
+    <string name="subject_life_science">জীবন বিজ্ঞান</string>
+    <string name="subject_history">ইতিহাস</string>
+    <string name="subject_geography">ভূগোল</string>
+
+    <!-- Common -->
+    <string name="offline_banner">ইন্টারনেট নেই। বই, ফ্ল্যাশকার্ড, রুটিন ও পুরোনো কুইজ অফলাইনে ব্যবহার করতে পারবে। AI ফিচারের জন্য ইন্টারনেট দরকার।</string>
+    <string name="internet_needed">এই AI ফিচারটি ব্যবহার করতে ইন্টারনেট সংযোগ প্রয়োজন।</string>
+    <string name="loading">লোড হচ্ছে...</string>
+    <string name="retry">আবার চেষ্টা করো</string>
+    <string name="cancel">বাতিল</string>
+    <string name="delete">মুছে ফেলো</string>
+    <string name="save">সংরক্ষণ করো</string>
+    <string name="back">পিছনে</string>
+    <string name="error_generic">কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করো।</string>
+    <string name="rate_limit_retrying">রেট লিমিট হয়েছে, %1$d সেকেন্ড পর আবার চেষ্টা করা হচ্ছে...</string>
+    <string name="no_textbook_context">তোমার যোগ করা পাঠ্যবইয়ে এই প্রশ্নের উত্তর খুঁজে পাওয়া যায়নি। অনুগ্রহ করে সংশ্লিষ্ট অধ্যায়ের PDF যোগ করো অথবা প্রশ্নটি অন্যভাবে লেখো।</string>
+    <string name="citations_title">তথ্যসূত্র (Citations)</string>
+
+    <!-- Home -->
+    <string name="home_greeting">হ্যালো বন্ধু!</string>
+    <string name="home_pick_subject">বিষয় বেছে নাও</string>
+    <string name="home_quick_actions">দ্রুত শুরু করো</string>
+    <string name="action_add_book">বই যোগ করো</string>
+    <string name="action_doubt_solver">সন্দেহ নিরসন</string>
+    <string name="action_summary">অধ্যায় সারসংক্ষেপ</string>
+    <string name="action_quiz">কুইজ তৈরি</string>
+    <string name="home_books_count">%1$dটি বই যোগ করা হয়েছে</string>
+    <string name="home_due_cards">%1$dটি কার্ড আজ রিভিশনের জন্য বাকি</string>
+
+    <!-- Library -->
+    <string name="library_title">আমার পাঠ্যবই</string>
+    <string name="library_empty">এখনো কোনো বই যোগ করা হয়নি।\nbanglashiksha.gov.in থেকে PDF ডাউনলোড করে নিচের বাটনে ট্যাপ করো।</string>
+    <string name="library_add_pdf">PDF বই যোগ করো</string>
+    <string name="library_book_name">বইয়ের নাম</string>
+    <string name="library_select_subject">বিষয় নির্বাচন করো</string>
+    <string name="library_default_chapter">ডিফল্ট অধ্যায়ের নাম (ঐচ্ছিক)</string>
+    <string name="library_start_ingest">প্রসেসিং শুরু করো</string>
+    <string name="library_resume">আবার চালু করো</string>
+    <string name="library_status_pending">অপেক্ষমান</string>
+    <string name="library_status_running">প্রসেস হচ্ছে...</string>
+    <string name="library_status_completed">সম্পন্ন</string>
+    <string name="library_status_failed">ব্যর্থ</string>
+    <string name="library_status_paused">বিরতি</string>
+    <string name="library_pages_progress">%1$d / %2$d পৃষ্ঠা সম্পন্ন</string>
+    <string name="library_chunks_count">%1$dটি অংশ (chunks)</string>
+    <string name="ocr_download_title">বাংলা OCR ডেটা দরকার</string>
+    <string name="ocr_download_desc">স্ক্যান করা PDF পড়ার জন্য ben.traineddata ফাইলটি ডাউনলোড করতে হবে অথবা সেটিংস থেকে ফাইল ইম্পোর্ট করো।</string>
+    <string name="ocr_downloading">বাংলা OCR ডেটা ডাউনলোড হচ্ছে...</string>
+    <string name="ocr_ready">বাংলা OCR প্রস্তুত</string>
+    <string name="ocr_import">OCR ফাইল ইম্পোর্ট করো</string>
+    <string name="notif_channel_ingestion">বই প্রসেসিং</string>
+    <string name="notif_ingestion_title">পড়ুয়া সাথী: বই প্রসেস হচ্ছে</string>
+    <string name="notif_channel_reminders">পড়ার রিমাইন্ডার</string>
+
+    <!-- Summary & Quiz -->
+    <string name="summary_title">অধ্যায়ের সারসংক্ষেপ</string>
+    <string name="summary_generate">সারসংক্ষেপ তৈরি করো</string>
+    <string name="summary_key_terms">গুরুত্বপূর্ণ পরিভাষা</string>
+    <string name="summary_empty">একটি অধ্যায় বা বিষয় বেছে নিয়ে সারসংক্ষেপ তৈরি করো।</string>
+    <string name="quiz_title">কুইজ জেনারেটর</string>
+    <string name="quiz_generate">নতুন কুইজ তৈরি করো</string>
+    <string name="quiz_score">তোমার স্কোর: %1$d / %2$d</string>
+    <string name="quiz_submit">উত্তর জমা দাও</string>
+    <string name="quiz_weak_topics">দুর্বল বিষয়সমূহ</string>
+    <string name="quiz_history">আগের কুইজ</string>
+    <string name="quiz_empty">এখনো কোনো কুইজ তৈরি করা হয়নি।</string>
+    <string name="quiz_short_answer">সংক্ষিপ্ত প্রশ্ন</string>
+    <string name="quiz_explanation">ব্যাখ্যা:</string>
+    <string name="chapter_filter_label">অধ্যায় (ঐচ্ছিক)</string>
+
+    <!-- Doubt Solver -->
+    <string name="doubt_title">সন্দেহ নিরসন (AI শিক্ষক)</string>
+    <string name="doubt_hint">বাংলা বা ইংরেজিতে তোমার প্রশ্ন লেখো...</string>
+    <string name="doubt_send">পাঠাও</string>
+    <string name="doubt_empty">যেকোনো প্রশ্ন করো! উত্তর শুধু তোমার যোগ করা পাঠ্যবইয়ের উপর ভিত্তি করে তথ্যসূত্রসহ দেওয়া হবে।</string>
+    <string name="doubt_all_subjects">সব বিষয়</string>
+
+    <!-- Flashcards -->
+    <string name="flashcards_title">ফ্ল্যাশকার্ড (SM-2)</string>
+    <string name="flashcards_add">কার্ড যোগ করো</string>
+    <string name="flashcards_front">প্রশ্ন / শব্দ / সূত্র</string>
+    <string name="flashcards_back">উত্তর / ব্যাখ্যা</string>
+    <string name="flashcards_tap_flip">উত্তর দেখতে ট্যাপ করো</string>
+    <string name="flashcards_again">আবার</string>
+    <string name="flashcards_hard">কঠিন</string>
+    <string name="flashcards_good">ভালো</string>
+    <string name="flashcards_easy">সহজ</string>
+    <string name="flashcards_empty">আজ রিভিশনের জন্য কোনো কার্ড বাকি নেই! নতুন কার্ড যোগ করো।</string>
+    <string name="flashcards_due_tab">আজকের রিভিশন</string>
+    <string name="flashcards_all_tab">সব কার্ড</string>
+
+    <!-- Planner -->
+    <string name="planner_title">পড়ার রুটিন</string>
+    <string name="planner_add_exam">পরীক্ষার তারিখ যোগ করো</string>
+    <string name="planner_exam_date">পরীক্ষার তারিখ (YYYY-MM-DD)</string>
+    <string name="planner_generate">দৈনিক রুটিন তৈরি করো</string>
+    <string name="planner_empty">পরীক্ষার তারিখ যোগ করে তোমার দৈনিক পড়ার রুটিন তৈরি করো।</string>
+    <string name="planner_progress">অগ্রগতি: %1$d%%</string>
+    <string name="planner_reminder_toggle">দৈনিক রিমাইন্ডার</string>
+
+    <!-- Settings -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_language">ভাষা (Language)</string>
+    <string name="settings_bengali">বাংলা</string>
+    <string name="settings_english">English</string>
+    <string name="settings_api_key">Gemini API Key</string>
+    <string name="settings_change_key">Key পরিবর্তন করো</string>
+    <string name="settings_delete_key">Key মুছে ফেলো</string>
+    <string name="settings_models">AI মডেল কনফিগারেশন</string>
+    <string name="settings_text_model">টেক্সট মডেল</string>
+    <string name="settings_embedding_model">এমবেডিং মডেল</string>
+    <string name="settings_ocr_section">বাংলা OCR ডেটা</string>
+    <string name="settings_ocr_download">ben.traineddata ডাউনলোড করো</string>
+    <string name="settings_ocr_missing">ডাউনলোড করা হয়নি</string>
+    <string name="settings_about">সম্পর্কে</string>
+    <string name="settings_about_desc">পড়ুয়া সাথী (Porua Sathi) — WBBSE নবম শ্রেণির জন্য সম্পূর্ণ অন-ডিভাইস, ব্যাকএন্ড-মুক্ত পড়াশোনার অ্যাপ।</string>
+</resources>

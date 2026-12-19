@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Porua Sathi</string>
+    <string name="app_tagline">Smart study companion for Class 9</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_library">Books</string>
+    <string name="nav_doubt">Ask</string>
+    <string name="nav_flashcards">Cards</string>
+    <string name="nav_planner">Plan</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding / API Key -->
+    <string name="onboarding_title">Welcome to Porua Sathi!</string>
+    <string name="onboarding_subtitle">Paste your own free Gemini API key. It stays encrypted strictly on your phone.</string>
+    <string name="onboarding_guide_title">How to get a free API key?</string>
+    <string name="onboarding_guide_steps">1. Open aistudio.google.com/apikey\n2. Sign in with your Google account\n3. Tap "Create API key"\n4. Copy and paste the key below</string>
+    <string name="api_key_label">Gemini API Key</string>
+    <string name="api_key_placeholder">Paste your API key here...</string>
+    <string name="api_key_save_continue">Save &amp; Continue</string>
+    <string name="api_key_test">Test Key</string>
+    <string name="api_key_testing">Testing key...</string>
+    <string name="api_key_valid">API key works!</string>
+    <string name="api_key_invalid">API key failed. Please double-check it.</string>
+    <string name="api_key_empty_error">Please enter a valid API key.</string>
+    <string name="api_key_security_note">Your key is never sent to any backend or logged. It is encrypted with Android Keystore.</string>
+
+    <!-- Subjects -->
+    <string name="subject_bengali">Bengali</string>
+    <string name="subject_english">English</string>
+    <string name="subject_math">Mathematics</string>
+    <string name="subject_physical_science">Physical Science</string>
+    <string name="subject_life_science">Life Science</string>
+    <string name="subject_history">History</string>
+    <string name="subject_geography">Geography</string>
+
+    <!-- Common -->
+    <string name="offline_banner">You are offline. Books, flashcards, planner, and past quizzes work offline. Internet is needed for AI features.</string>
+    <string name="internet_needed">Internet connection is needed for this AI feature.</string>
+    <string name="loading">Loading...</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="rate_limit_retrying">Rate limit reached, retrying in %1$ds...</string>
+    <string name="no_textbook_context">No relevant content was found in your ingested textbooks. Please add the chapter PDF or try rephrasing your question.</string>
+    <string name="citations_title">Citations</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Hi friend!</string>
+    <string name="home_pick_subject">Choose a subject</string>
+    <string name="home_quick_actions">Quick actions</string>
+    <string name="action_add_book">Add Book</string>
+    <string name="action_doubt_solver">Doubt Solver</string>
+    <string name="action_summary">Summary</string>
+    <string name="action_quiz">Quiz</string>
+    <string name="home_books_count">%1$d books added</string>
+    <string name="home_due_cards">%1$d cards due today</string>
+
+    <!-- Library -->
+    <string name="library_title">My Textbooks</string>
+    <string name="library_empty">No books added yet.\nDownload PDFs from banglashiksha.gov.in and tap Add Book below.</string>
+    <string name="library_add_pdf">Add PDF Book</string>
+    <string name="library_book_name">Book name</string>
+    <string name="library_select_subject">Select subject</string>
+    <string name="library_default_chapter">Default chapter name (optional)</string>
+    <string name="library_start_ingest">Start Ingestion</string>
+    <string name="library_resume">Resume</string>
+    <string name="library_status_pending">Pending</string>
+    <string name="library_status_running">Processing...</string>
+    <string name="library_status_completed">Completed</string>
+    <string name="library_status_failed">Failed</string>
+    <string name="library_status_paused">Paused</string>
+    <string name="library_pages_progress">%1$d / %2$d pages done</string>
+    <string name="library_chunks_count">%1$d chunks</string>
+    <string name="ocr_download_title">Bengali OCR data required</string>
+    <string name="ocr_download_desc">To read scanned PDFs, download ben.traineddata or import it manually from Settings.</string>
+    <string name="ocr_downloading">Downloading Bengali OCR data...</string>
+    <string name="ocr_ready">Bengali OCR ready</string>
+    <string name="ocr_import">Import OCR file</string>
+    <string name="notif_channel_ingestion">Book Ingestion</string>
+    <string name="notif_ingestion_title">Porua Sathi: Processing book</string>
+    <string name="notif_channel_reminders">Study Reminders</string>
+
+    <!-- Summary & Quiz -->
+    <string name="summary_title">Chapter Summary</string>
+    <string name="summary_generate">Generate Summary</string>
+    <string name="summary_key_terms">Key Terms</string>
+    <string name="summary_empty">Pick a subject or chapter and generate a grounded summary.</string>
+    <string name="quiz_title">Quiz Generator</string>
+    <string name="quiz_generate">Generate New Quiz</string>
+    <string name="quiz_score">Your score: %1$d / %2$d</string>
+    <string name="quiz_submit">Submit Answers</string>
+    <string name="quiz_weak_topics">Weak Topics</string>
+    <string name="quiz_history">Past Quizzes</string>
+    <string name="quiz_empty">No quizzes generated yet.</string>
+    <string name="quiz_short_answer">Short Answer</string>
+    <string name="quiz_explanation">Explanation:</string>
+    <string name="chapter_filter_label">Chapter (optional)</string>
+
+    <!-- Doubt Solver -->
+    <string name="doubt_title">Doubt Solver (AI Tutor)</string>
+    <string name="doubt_hint">Type your question in Bengali or English...</string>
+    <string name="doubt_send">Send</string>
+    <string name="doubt_empty">Ask any question! Answers are strictly grounded in your added textbooks with citations.</string>
+    <string name="doubt_all_subjects">All subjects</string>
+
+    <!-- Flashcards -->
+    <string name="flashcards_title">Flashcards (SM-2)</string>
+    <string name="flashcards_add">Add Card</string>
+    <string name="flashcards_front">Question / Term / Formula</string>
+    <string name="flashcards_back">Answer / Explanation</string>
+    <string name="flashcards_tap_flip">Tap to show answer</string>
+    <string name="flashcards_again">Again</string>
+    <string name="flashcards_hard">Hard</string>
+    <string name="flashcards_good">Good</string>
+    <string name="flashcards_easy">Easy</string>
+    <string name="flashcards_empty">No cards due today! Add a card to start practicing.</string>
+    <string name="flashcards_due_tab">Due Today</string>
+    <string name="flashcards_all_tab">All Cards</string>
+
+    <!-- Planner -->
+    <string name="planner_title">Study Planner</string>
+    <string name="planner_add_exam">Add Exam Date</string>
+    <string name="planner_exam_date">Exam date (YYYY-MM-DD)</string>
+    <string name="planner_generate">Generate Daily Schedule</string>
+    <string name="planner_empty">Add an exam date to generate your daily study schedule.</string>
+    <string name="planner_progress">Progress: %1$d%%</string>
+    <string name="planner_reminder_toggle">Daily Reminder</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_bengali">বাংলা</string>
+    <string name="settings_english">English</string>
+    <string name="settings_api_key">Gemini API Key</string>
+    <string name="settings_change_key">Change Key</string>
+    <string name="settings_delete_key">Delete Key</string>
+    <string name="settings_models">AI Model Configuration</string>
+    <string name="settings_text_model">Text Model</string>
+    <string name="settings_embedding_model">Embedding Model</string>
+    <string name="settings_ocr_section">Bengali OCR Data</string>
+    <string name="settings_ocr_download">Download ben.traineddata</string>
+    <string name="settings_ocr_missing">Not downloaded</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_desc">Porua Sathi — an on-device, backend-free study companion for WBBSE Class 9 students.</string>
+</resources>

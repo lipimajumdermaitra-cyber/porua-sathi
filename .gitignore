@@ -1,0 +1,31 @@
+# Android / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Secrets & Keystores
+*.jks
+*.keystore
+keystore.properties
+.env
+*.env
+
+# Textbooks (never commit or redistribute PDFs)
+/books/
+*.pdf
+*.traineddata
+
+# Logs & temporary files
+*.log
+hs_err_pid*
